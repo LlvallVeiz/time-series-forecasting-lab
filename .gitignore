@@ -1,0 +1,5 @@
+/forecast
+*.exe
+*.test
+*.out
+coverage.out
